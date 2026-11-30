@@ -1,0 +1,41 @@
+// Copyright (c) 2026 Beta Kuang <beta.kuang@gmail.com>
+//
+// This software is released under the MIT License.
+// https://opensource.org/licenses/MIT
+
+import 'internal/icon.dart';
+
+class TextWidth extends Icon {
+  const TextWidth({
+    super.key,
+    super.size,
+    super.strokeWidth,
+    super.color,
+  }) : super(_svg);
+
+  static const String _svg = '''<!--
+tags: [text-width, horizontal-scale, scale, width, stretch, condense, expand, typography, font, letter, text]
+category: Text
+unicode: "1040c"
+version: "3.54"
+-->
+<svg
+  xmlns="http://www.w3.org/2000/svg"
+  width="24"
+  height="24"
+  viewBox="0 0 24 24"
+  fill="none"
+  stroke="{{color}}" stroke-opacity="{{opacity}}"
+  stroke-width="{{strokeWidth}}"
+  stroke-linecap="round"
+  stroke-linejoin="round"
+>
+  <path d="M5 6v-2h14v2" />
+  <path d="M12 4v9" />
+  <path d="M10 13h4" />
+  <path d="M4 19h16" />
+  <path d="M18 21l2 -2l-2 -2" />
+  <path d="M6 17l-2 2l2 2" />
+</svg>
+''';
+}

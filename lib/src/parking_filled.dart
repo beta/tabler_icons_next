@@ -1,0 +1,30 @@
+// Copyright (c) 2026 Beta Kuang <beta.kuang@gmail.com>
+//
+// This software is released under the MIT License.
+// https://opensource.org/licenses/MIT
+
+import 'internal/icon.dart';
+
+class ParkingFilled extends Icon {
+  const ParkingFilled({
+    super.key,
+    super.size,
+    super.strokeWidth,
+    super.color,
+  }) : super(_svg);
+
+  static const String _svg = '''<!--
+unicode: "1041c"
+version: "3.54"
+-->
+<svg
+  xmlns="http://www.w3.org/2000/svg"
+  width="24"
+  height="24"
+  viewBox="0 0 24 24"
+  fill="{{color}}" fill-opacity="{{opacity}}"
+>
+  <path fill-rule="evenodd" d="M5 2h14a3 3 0 0 1 3 3v14a3 3 0 0 1 -3 3h-14a3 3 0 0 1 -3 -3v-14a3 3 0 0 1 3 -3M9.1 16a.9 .9 0 0 0 1.8 0v-3.1h1.767C14.202 12.9 14.9 11.292 14.9 10C14.9 8.708 14.202 7.1 12.667 7.1H10a.9 .9 0 0 0 -.9 .9v8zM10.9 11.1h1.767c.239 0 .433 -.493 .433 -1.1s-.194 -1.1 -.433 -1.1H10.9z" />
+</svg>
+''';
+}
