@@ -14,7 +14,7 @@ class Terminal extends Icon {
   }) : super(_svg);
 
   static const String _svg = '''<!--
-category: System
+category: Development
 tags: [console, command-line, cli, shell, prompt, bash, cmd, command, code, terminal]
 version: "1.6"
 unicode: "ebdc"

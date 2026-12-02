@@ -1,0 +1,30 @@
+// Copyright (c) 2026 Beta Kuang <beta.kuang@gmail.com>
+//
+// This software is released under the MIT License.
+// https://opensource.org/licenses/MIT
+
+import 'internal/icon.dart';
+
+class ShieldChevronFilled extends Icon {
+  const ShieldChevronFilled({
+    super.key,
+    super.size,
+    super.strokeWidth,
+    super.color,
+  }) : super(_svg);
+
+  static const String _svg = '''<!--
+unicode: "10466"
+version: "3.55"
+-->
+<svg
+  xmlns="http://www.w3.org/2000/svg"
+  width="24"
+  height="24"
+  viewBox="0 0 24 24"
+  fill="{{color}}" fill-opacity="{{opacity}}"
+>
+  <path d="M12.663 2.251a11 11 0 0 0 7.791 2.75a1 1 0 0 1 1.005 .717a13 13 0 0 1 -.119 7.717l-8.989 -3.371a1 1 0 0 0 -.702 0l-8.989 3.371a13 13 0 0 1 -.119 -7.717a1 1 0 0 1 1.005 -.717a11 11 0 0 0 7.791 -2.75a1 1 0 0 1 1.326 0zm7.909 13.032a13.012 13.012 0 0 1 -.275 .511a13 13 0 0 1 -8.046 6.174a1 1 0 0 1 -.502 0a13 13 0 0 1 -8.046 -6.174a13.012 13.012 0 0 1 -.275 -.511l8.572 -3.215l8.572 3.215z" />
+</svg>
+''';
+}

@@ -14,7 +14,7 @@ class Metronome extends Icon {
   }) : super(_svg);
 
   static const String _svg = '''<!--
-category: System
+category: Media
 tags: [tempo, rhythm, beat, bpm, timing, music, pace, tick]
 version: "2.40"
 unicode: "fd25"

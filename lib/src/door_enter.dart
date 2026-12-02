@@ -14,7 +14,7 @@ class DoorEnter extends Icon {
   }) : super(_svg);
 
   static const String _svg = '''<!--
-category: System
+category: Buildings
 tags: [enter, entrance, login, sign-in, log-in, check-in, entry, door, come-in]
 version: "1.43"
 unicode: "ef4c"

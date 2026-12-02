@@ -14,7 +14,7 @@ class JoinRound extends Icon {
   }) : super(_svg);
 
   static const String _svg = '''<!--
-category: System
+category: Design
 tags: [join, round, line-join, stroke, corner, rounded, vector, design, svg]
 version: "3.10"
 unicode: "ff4b"

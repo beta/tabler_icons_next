@@ -14,7 +14,7 @@ class MilitaryAward extends Icon {
   }) : super(_svg);
 
   static const String _svg = '''<!--
-category: System
+category: Badges
 tags: [medal, badge, honor, award, achievement, army, soldier, decoration, military]
 version: "1.50"
 unicode: "f079"

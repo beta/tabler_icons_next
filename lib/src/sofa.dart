@@ -14,7 +14,7 @@ class Sofa extends Icon {
   }) : super(_svg);
 
   static const String _svg = '''<!--
-category: System
+category: Buildings
 tags: [couch, settee, furniture, living-room, lounge, seat, home, sofa]
 version: "1.48"
 unicode: "efaf"

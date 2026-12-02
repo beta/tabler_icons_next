@@ -14,7 +14,7 @@ class RvTruck extends Icon {
   }) : super(_svg);
 
   static const String _svg = '''<!--
-category: System
+category: Vehicles
 tags: [rv, camper, motorhome, caravan, vehicle, camping, travel, truck]
 version: "2.37"
 unicode: "fcc0"

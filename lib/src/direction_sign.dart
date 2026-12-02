@@ -14,7 +14,7 @@ class DirectionSign extends Icon {
   }) : super(_svg);
 
   static const String _svg = '''<!--
-category: System
+category: Map
 tags: [direction-sign, signpost, road-sign, navigation, route, turn, way, traffic-sign, guide, direction, sign]
 version: "1.70"
 unicode: "f1f7"

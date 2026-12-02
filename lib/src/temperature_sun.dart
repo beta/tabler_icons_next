@@ -14,7 +14,7 @@ class TemperatureSun extends Icon {
   }) : super(_svg);
 
   static const String _svg = '''<!--
-category: System
+category: Weather
 tags: [hot, heat, warm, summer, sun, temperature, thermometer, weather]
 version: "2.47"
 unicode: "fda4"

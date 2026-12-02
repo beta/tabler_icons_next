@@ -14,7 +14,7 @@ class DeviceUnknown extends Icon {
   }) : super(_svg);
 
   static const String _svg = '''<!--
-category: System
+category: Devices
 tags: [unknown-device, unrecognized, unidentified, question, help, missing, device, hardware, undefined]
 unicode: "fef4"
 version: "3.5"

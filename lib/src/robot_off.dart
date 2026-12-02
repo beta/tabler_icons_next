@@ -14,7 +14,7 @@ class RobotOff extends Icon {
   }) : super(_svg);
 
   static const String _svg = '''<!--
-category: System
+category: Games
 tags: [bot, ai, android, automation, machine, assistant, chatbot, disabled, unavailable, inactive, hidden, robot, off]
 version: "1.66"
 unicode: "f192"

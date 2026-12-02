@@ -14,7 +14,7 @@ class Pillow extends Icon {
   }) : super(_svg);
 
   static const String _svg = '''<!--
-category: System
+category: Buildings
 tags: [cushion, sleep, bed, rest, bedroom, pillowcase, comfort, pillow]
 unicode: "10226"
 version: "3.41"

@@ -14,7 +14,7 @@ class CodeVariableMinus extends Icon {
   }) : super(_svg);
 
   static const String _svg = '''<!--
-category: System
+category: Development
 tags: [variable, minus, remove, delete-variable, placeholder, parameter, code, programming]
 unicode: "100ad"
 version: "3.23"

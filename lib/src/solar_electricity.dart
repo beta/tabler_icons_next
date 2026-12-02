@@ -14,7 +14,7 @@ class SolarElectricity extends Icon {
   }) : super(_svg);
 
   static const String _svg = '''<!--
-category: System
+category: Electrical
 tags: [solar-power, solar, energy, renewable, panel, sun, green]
 version: "2.37"
 unicode: "fcc1"

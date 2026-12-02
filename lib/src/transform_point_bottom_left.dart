@@ -14,7 +14,7 @@ class TransformPointBottomLeft extends Icon {
   }) : super(_svg);
 
   static const String _svg = '''<!--
-category: System
+category: Design
 tags: [transform, anchor-point, origin, pivot, bottom-left, corner, reference, anchor, point, bottom, left]
 version: "2.47"
 unicode: "fda5"

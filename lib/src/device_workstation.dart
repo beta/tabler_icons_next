@@ -15,7 +15,7 @@ class DeviceWorkstation extends Icon {
 
   static const String _svg = '''<!--
 tags: [workstation, desk, office, desktop, computer, monitor, workspace, workplace, setup, remote-work]
-category: System
+category: Devices
 unicode: "10273"
 version: "3.45"
 -->

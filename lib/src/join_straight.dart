@@ -14,7 +14,7 @@ class JoinStraight extends Icon {
   }) : super(_svg);
 
   static const String _svg = '''<!--
-category: System
+category: Design
 tags: [join, miter, straight, line-join, stroke, corner, vector, design, svg]
 unicode: "ff4a"
 version: "3.10"

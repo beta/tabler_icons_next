@@ -14,7 +14,7 @@ class Wood extends Icon {
   }) : super(_svg);
 
   static const String _svg = '''<!--
-category: System
+category: Nature
 tags: [wood, timber, log, lumber, tree, woodwork, logs, firewood]
 version: "1.88"
 unicode: "f359"

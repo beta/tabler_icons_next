@@ -14,7 +14,7 @@ class PropellerOff extends Icon {
   }) : super(_svg);
 
   static const String _svg = '''<!--
-category: System
+category: Vehicles
 tags: [fan, blade, rotor, airplane, boat, spin, ship, disabled, unavailable, inactive, hidden, propeller, off]
 version: "1.66"
 unicode: "f185"

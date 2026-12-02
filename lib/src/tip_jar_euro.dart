@@ -14,7 +14,7 @@ class TipJarEuro extends Icon {
   }) : super(_svg);
 
   static const String _svg = '''<!--
-category: System
+category: E-commerce
 tags: [tip, donation, donate, jar, money, euro, eur, charity, gratuity]
 unicode: "feec"
 version: "3.5"

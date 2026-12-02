@@ -14,7 +14,7 @@ class TestPipe2 extends Icon {
   }) : super(_svg);
 
   static const String _svg = '''<!--
-category: System
+category: Health
 tags: [test-tube, lab, laboratory, chemistry, science, experiment, sample, vial, tube, test]
 version: "1.61"
 unicode: "f0a4"

@@ -14,7 +14,7 @@ class ElevatorOff extends Icon {
   }) : super(_svg);
 
   static const String _svg = '''<!--
-category: System
+category: Buildings
 tags: [elevator, lift, floor, building, up-down, hotel, disabled, inactive, unavailable, slash, turn-off, accessibility, stairs-alternative, off]
 version: "1.94"
 unicode: "f3e8"

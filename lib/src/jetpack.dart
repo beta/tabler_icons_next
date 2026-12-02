@@ -14,7 +14,7 @@ class Jetpack extends Icon {
   }) : super(_svg);
 
   static const String _svg = '''<!--
-category: System
+category: Vehicles
 tags: [jetpack, rocket, fly, flight, sci-fi, future, space, transport]
 version: "1.108"
 unicode: "f581"

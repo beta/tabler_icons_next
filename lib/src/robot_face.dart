@@ -14,7 +14,7 @@ class RobotFace extends Icon {
   }) : super(_svg);
 
   static const String _svg = '''<!--
-category: System
+category: Games
 tags: [bot, ai, android, chatbot, assistant, machine, head, droid, robot]
 version: "2.37"
 unicode: "fcbe"

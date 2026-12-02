@@ -14,7 +14,7 @@ class HazeMoon extends Icon {
   }) : super(_svg);
 
   static const String _svg = '''<!--
-category: System
+category: Weather
 tags: [haze, fog, mist, night, moon, weather, forecast, hazy, cloudy]
 version: "2.24"
 unicode: "faf8"

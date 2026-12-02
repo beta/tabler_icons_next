@@ -15,7 +15,7 @@ class ThumbUp extends Icon {
 
   static const String _svg = '''<!--
 tags: [like, thumbs-up, upvote, good, positive, approve, feedback, reaction, thumb]
-category: System
+category: Mood
 version: "1.0"
 unicode: "eb3c"
 -->

@@ -14,7 +14,7 @@ class DentalBroken extends Icon {
   }) : super(_svg);
 
   static const String _svg = '''<!--
-category: System
+category: Health
 tags: [dental, tooth, broken-tooth, teeth, dentist, cavity, caries, toothache, medical, broken]
 version: "1.78"
 unicode: "f286"

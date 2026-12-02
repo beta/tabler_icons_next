@@ -14,7 +14,7 @@ class SolarPanel extends Icon {
   }) : super(_svg);
 
   static const String _svg = '''<!--
-category: System
+category: Electrical
 tags: [solar-power, solar, energy, renewable, panel, photovoltaic, sun, green]
 version: "2.7"
 unicode: "f7bf"

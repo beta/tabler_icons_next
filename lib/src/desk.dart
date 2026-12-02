@@ -14,7 +14,7 @@ class Desk extends Icon {
   }) : super(_svg);
 
   static const String _svg = '''<!--
-category: System
+category: Buildings
 tags: [desk, office, workspace, workstation, table, furniture, work, desktop, study]
 version: "2.41"
 unicode: "fd35"

@@ -14,7 +14,7 @@ class TransformPointTopRight extends Icon {
   }) : super(_svg);
 
   static const String _svg = '''<!--
-category: System
+category: Design
 tags: [transform, anchor-point, origin, pivot, top-right, corner, reference, anchor, point, top, right]
 version: "2.47"
 unicode: "fda8"

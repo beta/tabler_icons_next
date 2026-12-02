@@ -14,7 +14,7 @@ class DeviceProjector extends Icon {
   }) : super(_svg);
 
   static const String _svg = '''<!--
-category: System
+category: Devices
 tags: [projector, presentation, beamer, cinema, screening, slides, meeting, movie, display, device]
 version: "2.29"
 unicode: "fc11"

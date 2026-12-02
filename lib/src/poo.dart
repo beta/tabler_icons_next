@@ -14,7 +14,7 @@ class Poo extends Icon {
   }) : super(_svg);
 
   static const String _svg = '''<!--
-category: System
+category: Mood
 tags: [poop, poo, emoji, shit, crap, dung, toilet, funny]
 version: "1.75"
 unicode: "f258"

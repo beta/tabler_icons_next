@@ -14,7 +14,7 @@ class DirectionHorizontal extends Icon {
   }) : super(_svg);
 
   static const String _svg = '''<!--
-category: System
+category: Map
 tags: [direction, horizontal, left-right, signpost, navigation, route, way, arrows, sign]
 version: "1.8"
 unicode: "ebfa"

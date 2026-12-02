@@ -14,7 +14,7 @@ class LegoOff extends Icon {
   }) : super(_svg);
 
   static const String _svg = '''<!--
-category: System
+category: Games
 tags: [lego, toy, brick, block, play, disabled, off-state, unavailable, off]
 version: "1.94"
 unicode: "f401"

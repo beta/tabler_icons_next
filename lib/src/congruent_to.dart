@@ -14,7 +14,7 @@ class CongruentTo extends Icon {
   }) : super(_svg);
 
   static const String _svg = '''<!--
-category: System
+category: Math
 tags: [congruent, equal, equivalent, identical, approximately, math, symbol, operator, geometry]
 unicode: "ffa3"
 version: "3.12"

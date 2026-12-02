@@ -14,7 +14,7 @@ class Percentage80 extends Icon {
   }) : super(_svg);
 
   static const String _svg = '''<!--
-category: System
+category: Math
 tags: [percent, progress, pie-chart, ratio, share, fraction, loading, proportion, statistics, percentage]
 version: "3.4"
 unicode: "fed8"

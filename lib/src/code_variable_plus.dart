@@ -14,7 +14,7 @@ class CodeVariablePlus extends Icon {
   }) : super(_svg);
 
   static const String _svg = '''<!--
-category: System
+category: Development
 tags: [variable, plus, add, add-variable, insert, placeholder, parameter, code, programming]
 unicode: "100ac"
 version: "3.23"

@@ -14,7 +14,7 @@ class DoorExit extends Icon {
   }) : super(_svg);
 
   static const String _svg = '''<!--
-category: System
+category: Buildings
 tags: [exit, leave, logout, sign-out, log-out, check-out, door, emergency-exit, quit]
 version: "1.43"
 unicode: "ef4d"

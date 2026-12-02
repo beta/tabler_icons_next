@@ -14,7 +14,7 @@ class DoorOff extends Icon {
   }) : super(_svg);
 
   static const String _svg = '''<!--
-category: System
+category: Buildings
 tags: [door, entrance, entry, room, home, house, disabled, inactive, unavailable, slash, turn-off, doorway, access, off]
 version: "1.65"
 unicode: "f11b"

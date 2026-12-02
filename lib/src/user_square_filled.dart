@@ -1,0 +1,30 @@
+// Copyright (c) 2026 Beta Kuang <beta.kuang@gmail.com>
+//
+// This software is released under the MIT License.
+// https://opensource.org/licenses/MIT
+
+import 'internal/icon.dart';
+
+class UserSquareFilled extends Icon {
+  const UserSquareFilled({
+    super.key,
+    super.size,
+    super.strokeWidth,
+    super.color,
+  }) : super(_svg);
+
+  static const String _svg = '''<!--
+unicode: "10438"
+version: "3.55"
+-->
+<svg
+  xmlns="http://www.w3.org/2000/svg"
+  width="24"
+  height="24"
+  viewBox="0 0 24 24"
+  fill="{{color}}" fill-opacity="{{opacity}}"
+>
+  <path d="M2 5a3 3 0 0 1 3 -3h14a3 3 0 0 1 3 3v14a3 3 0 0 1 -3 3v-2a5 5 0 0 0 -5 -5h-4a5 5 0 0 0 -5 5v2a3 3 0 0 1 -3 -3v-14zm15 17h-10v-2a3 3 0 0 1 3 -3h4a3 3 0 0 1 3 3v2zm-9 -12a4 4 0 1 0 8 0a4 4 0 1 0 -8 0" />
+</svg>
+''';
+}

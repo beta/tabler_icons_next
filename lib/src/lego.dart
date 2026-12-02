@@ -14,7 +14,7 @@ class Lego extends Icon {
   }) : super(_svg);
 
   static const String _svg = '''<!--
-category: System
+category: Games
 tags: [lego, toy, brick, block, building-block, play, kids, minifigure]
 version: "1.0"
 unicode: "eadc"

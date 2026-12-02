@@ -14,7 +14,7 @@ class Transform extends Icon {
   }) : super(_svg);
 
   static const String _svg = '''<!--
-category: System
+category: Design
 tags: [transform, convert, change, reshape, morph, anchor, transformation, modify]
 version: "1.91"
 unicode: "f38e"

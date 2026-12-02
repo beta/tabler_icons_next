@@ -14,7 +14,7 @@ class Hanger2 extends Icon {
   }) : super(_svg);
 
   static const String _svg = '''<!--
-category: System
+category: E-commerce
 tags: [hanger, coat-hanger, clothes, clothing, wardrobe, closet, fashion, apparel, cloakroom]
 version: "1.61"
 unicode: "f09c"

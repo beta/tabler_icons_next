@@ -14,7 +14,7 @@ class Usb extends Icon {
   }) : super(_svg);
 
   static const String _svg = '''<!--
-category: System
+category: Devices
 tags: [usb, plug, connector, cable, port, device, flash-drive, usb-port]
 version: "1.53"
 unicode: "f00c"

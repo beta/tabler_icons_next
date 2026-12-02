@@ -14,7 +14,7 @@ class Man extends Icon {
   }) : super(_svg);
 
   static const String _svg = '''<!--
-category: System
+category: Gender
 tags: [man, male, boy, guy, gender, person, restroom, toilet, men]
 version: "1.0"
 unicode: "eae6"

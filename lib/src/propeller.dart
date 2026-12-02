@@ -14,7 +14,7 @@ class Propeller extends Icon {
   }) : super(_svg);
 
   static const String _svg = '''<!--
-category: System
+category: Vehicles
 tags: [fan, blade, rotor, airplane, boat, ship, spin, aviation, wind, propeller]
 version: "1.39"
 unicode: "eec4"

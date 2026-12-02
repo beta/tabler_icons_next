@@ -1,0 +1,30 @@
+// Copyright (c) 2026 Beta Kuang <beta.kuang@gmail.com>
+//
+// This software is released under the MIT License.
+// https://opensource.org/licenses/MIT
+
+import 'internal/icon.dart';
+
+class BrowserCheckFilled extends Icon {
+  const BrowserCheckFilled({
+    super.key,
+    super.size,
+    super.strokeWidth,
+    super.color,
+  }) : super(_svg);
+
+  static const String _svg = '''<!--
+unicode: "1053f"
+version: "3.55"
+-->
+<svg
+  xmlns="http://www.w3.org/2000/svg"
+  width="24"
+  height="24"
+  viewBox="0 0 24 24"
+  fill="{{color}}" fill-opacity="{{opacity}}"
+>
+  <path d="M3 5a2 2 0 0 1 2 -2h2v4h-4v-2zm6 -2h10a2 2 0 0 1 2 2v2h-12v-4zm12 6v10a2 2 0 0 1 -2 2h-14a2 2 0 0 1 -2 -2v-10h18zm-10 5.586l-.793 -.793a1 1 0 0 0 -1.414 1.414l1.5 1.5a1 1 0 0 0 1.414 0l3 -3a1 1 0 0 0 -1.414 -1.414l-2.293 2.293z" />
+</svg>
+''';
+}

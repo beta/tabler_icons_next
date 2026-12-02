@@ -14,7 +14,7 @@ class DirectionArrows extends Icon {
   }) : super(_svg);
 
   static const String _svg = '''<!--
-category: System
+category: Map
 tags: [direction, arrows, navigation, move, pan, dpad, four-way, up-down-left-right, controls, orientation]
 version: "2.41"
 unicode: "fd36"

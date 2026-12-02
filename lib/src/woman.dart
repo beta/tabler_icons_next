@@ -14,7 +14,7 @@ class Woman extends Icon {
   }) : super(_svg);
 
   static const String _svg = '''<!--
-category: System
+category: Gender
 tags: [woman, female, girl, lady, person, gender, women, feminine]
 version: "1.0"
 unicode: "eb53"

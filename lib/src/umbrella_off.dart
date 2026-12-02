@@ -14,7 +14,7 @@ class UmbrellaOff extends Icon {
   }) : super(_svg);
 
   static const String _svg = '''<!--
-category: System
+category: Weather
 tags: [umbrella, rain, weather, protection, disabled, inactive, parasol, shelter, off]
 version: "1.67"
 unicode: "f1bb"

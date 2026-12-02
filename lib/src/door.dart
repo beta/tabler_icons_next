@@ -14,7 +14,7 @@ class Door extends Icon {
   }) : super(_svg);
 
   static const String _svg = '''<!--
-category: System
+category: Buildings
 tags: [door, entrance, entry, room, home, house, doorway, access]
 version: "1.43"
 unicode: "ef4e"

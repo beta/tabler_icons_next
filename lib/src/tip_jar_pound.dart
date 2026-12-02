@@ -14,7 +14,7 @@ class TipJarPound extends Icon {
   }) : super(_svg);
 
   static const String _svg = '''<!--
-category: System
+category: E-commerce
 tags: [tip, donation, donate, jar, money, pound, gbp, charity, gratuity]
 unicode: "feeb"
 version: "3.5"

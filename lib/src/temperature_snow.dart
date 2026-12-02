@@ -14,7 +14,7 @@ class TemperatureSnow extends Icon {
   }) : super(_svg);
 
   static const String _svg = '''<!--
-category: System
+category: Weather
 tags: [cold, freezing, frost, winter, snow, temperature, thermometer, weather]
 version: "2.47"
 unicode: "fda3"

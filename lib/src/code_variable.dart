@@ -14,7 +14,7 @@ class CodeVariable extends Icon {
   }) : super(_svg);
 
   static const String _svg = '''<!--
-category: System
+category: Development
 tags: [variable, var, function, placeholder, parameter, token, code, programming, developer, braces]
 version: "3.23"
 unicode: "100ab"

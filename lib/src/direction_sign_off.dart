@@ -14,7 +14,7 @@ class DirectionSignOff extends Icon {
   }) : super(_svg);
 
   static const String _svg = '''<!--
-category: System
+category: Map
 tags: [direction-sign, signpost, road-sign, navigation, route, turn, disabled, inactive, unavailable, slash, turn-off, way, traffic-sign, direction, sign, off]
 version: "1.94"
 unicode: "f3e5"

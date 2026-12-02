@@ -14,7 +14,7 @@ class UmbrellaClosed extends Icon {
   }) : super(_svg);
 
   static const String _svg = '''<!--
-category: System
+category: Weather
 tags: [umbrella, closed, rain, weather, parasol, shelter, closed-umbrella, rainy]
 version: "3.7"
 unicode: "ff0c"

@@ -14,7 +14,7 @@ class PlaylistAdd extends Icon {
   }) : super(_svg);
 
   static const String _svg = '''<!--
-category: System
+category: Media
 tags: [add-to-playlist, queue, music, songs, add, new, plus, library, list, playlist]
 version: "1.53"
 unicode: "f008"

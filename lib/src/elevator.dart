@@ -14,7 +14,7 @@ class Elevator extends Icon {
   }) : super(_svg);
 
   static const String _svg = '''<!--
-category: System
+category: Buildings
 tags: [elevator, lift, floor, building, up-down, hotel, accessibility, stairs-alternative]
 version: "1.51"
 unicode: "efdf"

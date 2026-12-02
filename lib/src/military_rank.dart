@@ -14,7 +14,7 @@ class MilitaryRank extends Icon {
   }) : super(_svg);
 
   static const String _svg = '''<!--
-category: System
+category: Badges
 tags: [rank, chevron, army, stripes, insignia, soldier, sergeant, badge, military]
 version: "1.50"
 unicode: "efcf"

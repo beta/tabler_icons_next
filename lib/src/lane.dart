@@ -14,7 +14,7 @@ class Lane extends Icon {
   }) : super(_svg);
 
   static const String _svg = '''<!--
-category: System
+category: Map
 tags: [lane, road, track, two-lines, parallel, lines, pathway]
 version: "2.24"
 unicode: "faf9"

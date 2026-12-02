@@ -14,7 +14,7 @@ class SofaOff extends Icon {
   }) : super(_svg);
 
   static const String _svg = '''<!--
-category: System
+category: Buildings
 tags: [couch, settee, furniture, living-room, lounge, seat, home, disabled, unavailable, inactive, hidden, sofa, off]
 version: "1.94"
 unicode: "f42c"

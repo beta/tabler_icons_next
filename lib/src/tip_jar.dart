@@ -14,7 +14,7 @@ class TipJar extends Icon {
   }) : super(_svg);
 
   static const String _svg = '''<!--
-category: System
+category: E-commerce
 tags: [tip, donation, donate, jar, money, charity, support, gratuity]
 unicode: "feea"
 version: "3.5"

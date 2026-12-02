@@ -14,7 +14,7 @@ class UfoOff extends Icon {
   }) : super(_svg);
 
   static const String _svg = '''<!--
-category: System
+category: Games
 tags: [ufo, alien, spaceship, flying-saucer, disabled, inactive, extraterrestrial, outer-space, off]
 version: "1.76"
 unicode: "f26e"

@@ -14,7 +14,7 @@ class SkewY extends Icon {
   }) : super(_svg);
 
   static const String _svg = '''<!--
-category: System
+category: Design
 tags: [skew, vertical, slant, distort, transform, oblique]
 version: "2.41"
 unicode: "fd3c"

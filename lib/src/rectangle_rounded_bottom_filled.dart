@@ -1,0 +1,30 @@
+// Copyright (c) 2026 Beta Kuang <beta.kuang@gmail.com>
+//
+// This software is released under the MIT License.
+// https://opensource.org/licenses/MIT
+
+import 'internal/icon.dart';
+
+class RectangleRoundedBottomFilled extends Icon {
+  const RectangleRoundedBottomFilled({
+    super.key,
+    super.size,
+    super.strokeWidth,
+    super.color,
+  }) : super(_svg);
+
+  static const String _svg = '''<!--
+unicode: "10483"
+version: "3.55"
+-->
+<svg
+  xmlns="http://www.w3.org/2000/svg"
+  width="24"
+  height="24"
+  viewBox="0 0 24 24"
+  fill="{{color}}" fill-opacity="{{opacity}}"
+>
+  <path d="M9 19a7 7 0 0 1 -7 -7v-5a2 2 0 0 1 2 -2h16a2 2 0 0 1 2 2v5a7 7 0 0 1 -7 7h-6z" />
+</svg>
+''';
+}

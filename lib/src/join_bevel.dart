@@ -14,7 +14,7 @@ class JoinBevel extends Icon {
   }) : super(_svg);
 
   static const String _svg = '''<!--
-category: System
+category: Design
 tags: [join, bevel, line-join, stroke, corner, vector, design, svg]
 unicode: "ff4c"
 version: "3.10"

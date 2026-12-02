@@ -1,0 +1,30 @@
+// Copyright (c) 2026 Beta Kuang <beta.kuang@gmail.com>
+//
+// This software is released under the MIT License.
+// https://opensource.org/licenses/MIT
+
+import 'internal/icon.dart';
+
+class HighlightFilled extends Icon {
+  const HighlightFilled({
+    super.key,
+    super.size,
+    super.strokeWidth,
+    super.color,
+  }) : super(_svg);
+
+  static const String _svg = '''<!--
+unicode: "104f5"
+version: "3.55"
+-->
+<svg
+  xmlns="http://www.w3.org/2000/svg"
+  width="24"
+  height="24"
+  viewBox="0 0 24 24"
+  fill="{{color}}" fill-opacity="{{opacity}}"
+>
+  <path d="M7 20h-4a1 1 0 0 1 -1 -1v-4a1 1 0 0 1 .293 -.707l.793 -.793l5.414 5.414l-.793 .793a1 1 0 0 1 -.707 .293zm-2.5 -7.914l6.586 -6.586l5.414 5.414l-6.586 6.586l-5.414 -5.414zm8 -8l.293 -.293a3.828 3.828 0 0 1 5.414 5.414l-.293 .293l-5.414 -5.414zm9.5 10.914v4a1 1 0 0 1 -1 1h-8a1 1 0 0 1 -.707 -1.707l4 -4a1 1 0 0 1 .707 -.293h4a1 1 0 0 1 1 1z" />
+</svg>
+''';
+}
