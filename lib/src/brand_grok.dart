@@ -1,0 +1,38 @@
+// Copyright (c) 2026 Beta Kuang <beta.kuang@gmail.com>
+//
+// This software is released under the MIT License.
+// https://opensource.org/licenses/MIT
+
+import 'internal/icon.dart';
+
+class BrandGrok extends Icon {
+  const BrandGrok({
+    super.key,
+    super.size,
+    super.strokeWidth,
+    super.color,
+  }) : super(_svg);
+
+  static const String _svg = '''<!--
+tags: [grok, xai, ai, artificial-intelligence, llm, chatbot, logo, brand]
+category: Brand
+unicode: "10565"
+version: "3.56"
+-->
+<svg
+  xmlns="http://www.w3.org/2000/svg"
+  width="24"
+  height="24"
+  viewBox="0 0 24 24"
+  fill="none"
+  stroke="{{color}}" stroke-opacity="{{opacity}}"
+  stroke-width="{{strokeWidth}}"
+  stroke-linecap="round"
+  stroke-linejoin="round"
+>
+  <path d="M3 21c2 -1.8 3.69 -4.2 2.94 -5.5a7 7 0 0 1 7.87 -10.26" />
+  <path d="M21 3c-2 1.8 -3.69 4.2 -2.94 5.5a7 7 0 0 1 -7.87 10.26" />
+  <path d="M9.7 14.3l11.3 -11.3" />
+</svg>
+''';
+}
