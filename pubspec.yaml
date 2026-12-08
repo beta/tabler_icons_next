@@ -11,7 +11,7 @@ environment:
 dependencies:
   flutter:
     sdk: flutter
-  flutter_svg: ^2.3.0
+  flutter_svg: ^2.5.1
   mustache_template: ^2.0.6
 
 dev_dependencies:
