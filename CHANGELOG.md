@@ -1,3 +1,7 @@
+## 4.8.0
+
+- Update icons from upstream v3.56.0. Refer to [tabler-icons release page](https://github.com/tabler/tabler-icons/releases/tag/v3.56.0) for changes.
+
 ## 4.7.0
 
 - Update icons from upstream v3.55.0. Refer to [tabler-icons release page](https://github.com/tabler/tabler-icons/releases/tag/v3.55.0) for changes.
