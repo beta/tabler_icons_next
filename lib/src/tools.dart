@@ -14,7 +14,7 @@ class Tools extends Icon {
   }) : super(_svg);
 
   static const String _svg = '''<!--
-tags: [tools, wrench, screwdriver, repair, fix, settings, maintenance, toolbox]
+tags: [tools, pencil, ruler, design, draw, sketch, draft, drafting, measure, edit, write, compose, create]
 category: Design
 version: "1.5"
 unicode: "ebca"

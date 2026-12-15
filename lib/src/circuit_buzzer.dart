@@ -1,0 +1,38 @@
+// Copyright (c) 2026 Beta Kuang <beta.kuang@gmail.com>
+//
+// This software is released under the MIT License.
+// https://opensource.org/licenses/MIT
+
+import 'internal/icon.dart';
+
+class CircuitBuzzer extends Icon {
+  const CircuitBuzzer({
+    super.key,
+    super.size,
+    super.strokeWidth,
+    super.color,
+  }) : super(_svg);
+
+  static const String _svg = '''<!--
+tags: [buzzer, beeper, sound, alarm, piezo, audio, circuit, electronics, electrical, schematic, diagram, electricity, component]
+category: Electrical
+unicode: "105b5"
+version: "3.59"
+-->
+<svg
+  xmlns="http://www.w3.org/2000/svg"
+  width="24"
+  height="24"
+  viewBox="0 0 24 24"
+  fill="none"
+  stroke="{{color}}" stroke-opacity="{{opacity}}"
+  stroke-width="{{strokeWidth}}"
+  stroke-linecap="round"
+  stroke-linejoin="round"
+>
+  <path d="M4 13a8 8 0 0 1 16 0h-16" />
+  <path d="M9 13v7" />
+  <path d="M15 13v7" />
+</svg>
+''';
+}

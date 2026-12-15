@@ -14,7 +14,7 @@ class ToolsOff extends Icon {
   }) : super(_svg);
 
   static const String _svg = '''<!--
-tags: [tools, wrench, screwdriver, repair, settings, disabled, inactive, toolbox, off]
+tags: [tools, pencil, ruler, design, draw, sketch, draft, drafting, measure, disabled, inactive, off]
 category: Design
 version: "1.67"
 unicode: "f1b7"

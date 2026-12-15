@@ -5,8 +5,8 @@
 
 import 'internal/icon.dart';
 
-class PencilRuler extends Icon {
-  const PencilRuler({
+class CircuitPotentiometer extends Icon {
+  const CircuitPotentiometer({
     super.key,
     super.size,
     super.strokeWidth,
@@ -14,10 +14,10 @@ class PencilRuler extends Icon {
   }) : super(_svg);
 
   static const String _svg = '''<!--
-tags: [pencil, ruler, design, draw, sketch, draft, measure, edit, write, compose, create, tools, drafting]
-category: Design
-unicode: "102ca"
-version: "3.50"
+tags: [potentiometer, pot, variable, resistor, trimmer, wiper, circuit, electronics, electrical, schematic, diagram, electricity, component]
+category: Electrical
+unicode: "105a1"
+version: "3.59"
 -->
 <svg
   xmlns="http://www.w3.org/2000/svg"
@@ -30,12 +30,9 @@ version: "3.50"
   stroke-linecap="round"
   stroke-linejoin="round"
 >
-  <path d="M4 20h4l10.5 -10.5a2.828 2.828 0 1 0 -4 -4l-10.5 10.5v4" />
-  <path d="M13.5 6.5l4 4" />
-  <path d="M7.3 11.3l-4.3 -4.3l4 -4l4.3 4.3" />
-  <path d="M8 7l1.5 -1.5" />
-  <path d="M12.7 16.7l4.3 4.3l4 -4l-4.3 -4.3" />
-  <path d="M17 16l1.5 -1.5" />
+  <path d="M2 15h2l2 -4l3 8l3 -8l3 8l3 -8l1.5 4h2.5" />
+  <path d="M12 2v5" />
+  <path d="M9 4l3 3l3 -3" />
 </svg>
 ''';
 }
