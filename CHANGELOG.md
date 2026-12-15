@@ -1,3 +1,9 @@
+## 4.11.0
+
+- Update icons from upstream v3.59.0. Refer to [tabler-icons release page](https://github.com/tabler/tabler-icons/releases/tag/v3.59.0) for changes.
+- Update `flutter_svg` dependency to v2.6.0.
+- (Gallery) Use `material_ui` package instead of built-in `flutter/material.dart`.
+
 ## 4.10.0
 
 - Update icons from upstream v3.58.0. Refer to [tabler-icons release page](https://github.com/tabler/tabler-icons/releases/tag/v3.58.0) for changes.
