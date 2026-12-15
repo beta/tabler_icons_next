@@ -10,7 +10,8 @@ environment:
 dependencies:
   flutter:
     sdk: flutter
-  flutter_svg: ^2.5.1
+  flutter_svg: ^2.6.0
+  material_ui: ^1.14.0
   package_info_plus: ^10.2.2
   tabler_icons_next:
     path: ..
@@ -19,7 +20,7 @@ dependencies:
 dev_dependencies:
   flutter_test:
     sdk: flutter
-  flutter_lints: ^2.0.0
+  flutter_lints: ^2.0.3
 
 flutter:
   uses-material-design: true
